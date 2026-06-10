@@ -1,0 +1,23 @@
+JORDAN LEE
+jordan.lee@mail.io | Austin, TX
+
+SUMMARY
+Full-stack developer with 2 years experience in web applications and basic ML scripts.
+
+SKILLS
+JavaScript, Node.js, React, MongoDB, Python (beginner), HTML/CSS
+
+EXPERIENCE
+Junior Developer | WebAgency | 2022–Present (2 years)
+- Built client websites and REST APIs with Express
+- Some Python scripts for data cleanup
+
+EDUCATION
+Associate Degree, Community College, 2021
+
+PROJECTS
+Portfolio Website
+- Personal site with React and Node.js
+
+E-commerce Plugin
+- WordPress customization for small business clients

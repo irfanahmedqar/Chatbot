@@ -1,0 +1,28 @@
+Senior Backend Engineer — AI Platform
+
+We are hiring a Senior Backend Engineer to build our multi-agent AI recruitment SaaS platform.
+
+Requirements:
+- 3-5 years professional software development experience
+- Strong Python skills (FastAPI, async/await)
+- PostgreSQL and SQLAlchemy experience
+- Experience with OpenAI / LLM APIs and prompt engineering
+- Docker and CI/CD familiarity
+
+Nice to have:
+- React or Next.js experience
+- Redis, Celery background workers
+- Vector databases (FAISS, ChromaDB)
+- Multi-agent system design
+
+Education:
+- Bachelor's degree in Computer Science or equivalent experience
+
+Responsibilities:
+- Design and implement scalable REST APIs
+- Build multi-agent orchestration pipelines
+- Optimize LLM usage for cost and latency
+- Collaborate with product and frontend teams
+- Maintain production-grade observability and audit logs
+
+Domain: HR Tech, AI SaaS, B2B recruitment automation.

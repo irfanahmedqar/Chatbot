@@ -1,0 +1,30 @@
+SAMIRA PATEL
+samira.patel@pro.dev | Seattle, WA
+
+SUMMARY
+Backend engineer with 4 years in distributed systems and ML infrastructure. Strong match for AI platform roles.
+
+SKILLS
+Python, Go, FastAPI, gRPC, PostgreSQL, Kubernetes, OpenAI, LangChain, vector search, AWS
+
+EXPERIENCE
+Backend Engineer | CloudAI Inc | 2020–Present (4 years)
+- ML inference APIs and agent orchestration prototypes
+- PostgreSQL + Redis architecture for hiring analytics product
+
+Software Engineer | FinServe | 2018–2020 (2 years)
+- Payment processing microservices
+
+EDUCATION
+M.S. Computer Science, Tech Institute, 2018
+B.S. Information Systems, 2016
+
+CERTIFICATIONS
+AWS Solutions Architect Associate
+
+PROJECTS
+TalentMatch AI — B2B recruiter copilot
+- Semantic search over 50k resumes using embeddings
+- Multi-criteria scoring engine
+
+Open-source: faiss-helper (Python utilities for vector indexing)

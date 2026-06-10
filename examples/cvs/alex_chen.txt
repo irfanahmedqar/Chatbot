@@ -1,0 +1,29 @@
+ALEX CHEN
+alex.chen@email.com | San Francisco, CA
+
+SUMMARY
+Senior Backend Engineer with 5 years building scalable APIs, async systems, and AI-powered products.
+
+SKILLS
+Python, FastAPI, PostgreSQL, Docker, Redis, OpenAI API, async programming, SQLAlchemy, Celery
+
+EXPERIENCE
+Senior Backend Engineer | TechCorp | 2021–Present (3 years)
+- Built async FastAPI services handling 10M+ requests/month
+- Integrated OpenAI embeddings and chat completions for product features
+- Designed PostgreSQL schemas and migration pipelines
+
+Software Engineer | StartupXYZ | 2019–2021 (2 years)
+- Full-stack development with Python backend and React frontend
+
+EDUCATION
+B.S. Computer Science, State University, 2018
+
+PROJECTS
+AI Hiring Assistant (2024)
+- Multi-agent recruitment system using FastAPI and OpenAI
+- Reduced manual screening time by 60%
+- Technologies: Python, FastAPI, PostgreSQL, Docker
+
+Real-time Analytics Pipeline
+- Event streaming with Redis and background workers
