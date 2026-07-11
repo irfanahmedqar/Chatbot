@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qarshi HR — Sign in</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="auth-wrap">
+    <!-- Brand / value panel -->
+    <aside class="auth-hero">
+      <div class="logo-plate"><img src="/assets/logo.png" alt="Qarshi"></div>
+      <div>
+        <h1>Complete your onboarding file</h1>
+        <p>Upload your joining documents securely, track verification in real time,
+           and hear back from HR — all in one place.</p>
+        <div class="hero-steps">
+          <div class="hero-step"><div class="n">1</div>
+            <div><b>Upload your documents</b><span>Testimonials, forms and certificates, one at a time.</span></div></div>
+          <div class="hero-step"><div class="n">2</div>
+            <div><b>Track your progress</b><span>Watch each section complete as you go.</span></div></div>
+          <div class="hero-step"><div class="n">3</div>
+            <div><b>Apply for verification</b><span>HR reviews your file and responds with any notes.</span></div></div>
+        </div>
+      </div>
+      <div style="font-size:13px;color:rgba(255,255,255,.75);">Qarshi Industries · Human Resources</div>
+    </aside>
+
+    <!-- Auth forms -->
+    <main class="auth-panel">
+      <div class="auth-box">
+        <div class="tabs">
+          <button id="tabSignin" class="active">Sign in</button>
+          <button id="tabSignup">Create account</button>
+        </div>
+
+        <!-- Sign in -->
+        <section id="signinView">
+          <h2>Welcome back</h2>
+          <p class="lead">Sign in to continue your document submission.</p>
+          <div class="field">
+            <label for="siEmail">Email</label>
+            <input id="siEmail" type="email" autocomplete="email" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="siPass">Password</label>
+            <input id="siPass" type="password" autocomplete="current-password" placeholder="Your password">
+          </div>
+          <button class="btn btn-primary btn-block" id="signinBtn">Sign in</button>
+          <p class="lead" style="margin-top:14px;font-size:13px;">
+            Didn’t get the confirmation email?
+            <a href="#" id="resendLink">Resend link</a>
+          </p>
+        </section>
+
+        <!-- Sign up -->
+        <section id="signupView" class="hidden">
+          <h2>Create your account</h2>
+          <p class="lead">Use the email address you shared with HR.</p>
+          <div class="field">
+            <label for="suName">Full name</label>
+            <input id="suName" type="text" autocomplete="name" placeholder="As on your CNIC">
+          </div>
+          <div class="field">
+            <label for="suEmail">Email</label>
+            <input id="suEmail" type="email" autocomplete="email" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="suPass">Password</label>
+            <input id="suPass" type="password" autocomplete="new-password" placeholder="At least 8 characters">
+          </div>
+          <button class="btn btn-primary btn-block" id="signupBtn">Create account</button>
+        </section>
+
+        <div class="divider" id="googleDivider">or</div>
+        <div id="googleBtnHolder"></div>
+        <p id="googleHint" class="lead hidden" style="text-align:center;font-size:12px;margin-top:12px;"></p>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

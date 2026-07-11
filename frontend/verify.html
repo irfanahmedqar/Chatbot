@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qarshi HR — Verification</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="/assets/logo.png" alt="Qarshi">
+        <div class="brand-sub"><b>HR Document System</b>Verification portal</div>
+      </div>
+      <div class="topbar-actions" id="userChip"></div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="hr-grid">
+        <!-- Queue -->
+        <div class="card card-pad sticky-side">
+          <h2 class="section-title" style="font-size:17px;">Verification queue</h2>
+          <p class="section-sub" style="margin-bottom:14px;">Candidates who applied for verification.</p>
+          <div id="queue"><div class="empty"><span class="spinner dark"></span> Loading…</div></div>
+        </div>
+
+        <!-- Detail -->
+        <div id="detail">
+          <div class="card card-pad">
+            <div class="empty">Select a candidate from the queue to review their file.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/verify.js"></script>
+</body>
+</html>

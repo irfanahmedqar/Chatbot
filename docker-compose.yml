@@ -1,0 +1,30 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Override any value from .env.example here, or use env_file below.
+      - ENV=production
+      - SECRET_KEY=${SECRET_KEY:-change-me-to-a-long-random-string}
+      - BASE_URL=${BASE_URL:-http://localhost:8000}
+      - HR_EMAIL=${HR_EMAIL:-hr.verification@qarshi.com}
+      - UPLOAD_DIR=/app/uploads
+      - DATABASE_URL=sqlite:////app/data/qarshi_hr.db
+      # Optional integrations — uncomment/populate in a local .env, which
+      # docker compose auto-loads for ${VAR} substitution:
+      - SMTP_HOST=${SMTP_HOST:-}
+      - SMTP_PORT=${SMTP_PORT:-587}
+      - SMTP_USER=${SMTP_USER:-}
+      - SMTP_PASSWORD=${SMTP_PASSWORD:-}
+      - SMTP_FROM=${SMTP_FROM:-Qarshi HR <no-reply@qarshi.com>}
+      - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+    volumes:
+      - uploads:/app/uploads
+      - data:/app/data
+    restart: unless-stopped
+
+volumes:
+  uploads:
+  data:

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qarshi HR — My documents</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="/assets/logo.png" alt="Qarshi">
+        <div class="brand-sub"><b>HR Document System</b>Candidate portal</div>
+      </div>
+      <div class="topbar-actions" id="userChip"></div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div id="statusBanner"></div>
+
+      <div class="grid-2">
+        <!-- Left: progress summary -->
+        <div class="card card-pad sticky-side">
+          <div class="ring-wrap">
+            <div class="ring">
+              <svg width="148" height="148" viewBox="0 0 148 148">
+                <circle class="track" cx="74" cy="74" r="62"></circle>
+                <circle class="value" id="ringValue" cx="74" cy="74" r="62"
+                        stroke-dasharray="389.6" stroke-dashoffset="389.6"></circle>
+              </svg>
+              <div class="pct"><div><b id="ringPct">0%</b><span id="ringCount">0 of 0</span></div></div>
+            </div>
+            <div style="margin-top:6px;font-weight:700;">Required documents</div>
+            <div class="muted" style="font-size:13px;">Upload everything marked required to apply.</div>
+          </div>
+
+          <hr style="border:none;border-top:1px solid var(--line);margin:22px 0;">
+
+          <div style="font-weight:800;font-size:14px;margin-bottom:14px;">Sections</div>
+          <ul class="stepper" id="stepper"></ul>
+
+          <button class="btn btn-primary btn-block" id="applyBtn" disabled style="margin-top:22px;">
+            Apply for verification
+          </button>
+          <p class="muted" id="applyHint" style="font-size:12px;text-align:center;margin:10px 0 0;"></p>
+        </div>
+
+        <!-- Right: verification timeline + uploaders -->
+        <div>
+          <div class="card card-pad" style="margin-bottom:24px;">
+            <h2 class="section-title">Verification status</h2>
+            <p class="section-sub">Your file moves through these stages. HR notes appear below.</p>
+            <div class="timeline" id="timeline"></div>
+            <div id="notesArea"></div>
+          </div>
+
+          <div class="card card-pad">
+            <h2 class="section-title">Upload your documents</h2>
+            <p class="section-sub">Add files one at a time. Accepted: PDF, JPG, PNG, WEBP (max 15&nbsp;MB each).</p>
+            <div id="uploadArea"><div class="empty"><span class="spinner dark"></span> Loading…</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
