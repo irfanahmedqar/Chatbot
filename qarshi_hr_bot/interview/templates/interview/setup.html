@@ -1,0 +1,20 @@
+{% extends "interview/base.html" %}
+{% block content %}
+<div class="card">
+  <h2 style="margin-top:0;">Start a new screening interview</h2>
+  <p>Paste the job title and job description. The bot will auto-generate generic
+     screening questions from the JD, then ask standard HR questions.</p>
+  <form method="post">
+    {% csrf_token %}
+    <label for="job_title">Job Title / Position</label>
+    <input type="text" id="job_title" name="job_title" placeholder="e.g. Sales Officer" required>
+    <label for="job_description">Job Description (JD)</label>
+    <textarea id="job_description" name="job_description"
+      placeholder="Paste the full job description here..."></textarea>
+    <div style="margin-top:18px; display:flex; gap:14px; align-items:center;">
+      <button type="submit">Start Interview</button>
+      <a class="link" href="{% url 'download_master' %}">Download candidates.xlsx</a>
+    </div>
+  </form>
+</div>
+{% endblock %}
